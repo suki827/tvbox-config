@@ -39,16 +39,19 @@ CCTV1,http://173.208.212.130:8181/720p/cctv1.m3u8
 CCTV2,http://173.208.212.130:8181/720p/cctv2.m3u8
 CCTV3,http://173.208.212.130:8181/720p/cctv3.m3u8
 CCTV4,http://173.208.212.130:8181/720p/cctv4.m3u8
-CCTV5,http://173.208.212.130:8181/720p/cctv5.m3u8
+CCTV5,http://107.150.60.122/live/cctv5hd.m3u8
+CCTV5,http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub
 CCTV5+,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
 CCTV6,http://173.208.212.130:8181/720p/cctv6.m3u8
 CCTV7,http://173.208.212.130:8181/720p/cctv7.m3u8
 CCTV8,http://173.208.212.130:8181/720p/cctv8.m3u8
-CCTV9,http://173.208.212.130:8181/720p/cctv9.m3u8
+CCTV9,http://74.91.26.218:82/live/cctv9hd.m3u8
+CCTV9,http://173.208.234.146/live/cctv9.m3u8
 CCTV10,http://173.208.212.130:8181/720p/cctv10.m3u8
 CCTV11,http://173.208.212.130:8181/720p/cctv11.m3u8
 CCTV12,http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
-CCTV13,http://173.208.212.130:8181/720p/cctv13.m3u8
+CCTV13,http://74.91.26.218:82/live/cctv13hd.m3u8
+CCTV13,http://192.151.150.154/live/cctv13hd.m3u8
 CCTV14,http://173.208.212.130:8181/720p/cctv14.m3u8
 CCTV15,http://173.208.212.130:8181/720p/cctv15.m3u8
 CCTV16,http://173.208.212.130:8181/720p/cctv16.m3u8
@@ -96,6 +99,16 @@ CCTV央视台球,http://173.208.212.130:8181/720p/ystq.m3u8
 邵氏1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbsswx
 邵氏2,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssdz
 邵氏3,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssxj
+央视国际,#genre#
+CCTV4 亚洲,http://74.91.26.218:82/live/cctv4hd.m3u8
+CCTV4 欧洲,https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=1192000&audioId=1&videoId=12
+CCTV4 美洲,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+CGTN 英语,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+CGTN Documentary 英语纪录片,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+CGTN Global Biz 环球财经,https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
+CGTN 法语,https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+CGTN 西班牙语,https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+CGTN 俄语,https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 美国,#genre#
 00s Replay,https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 3ABN English,https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
@@ -940,9 +953,6 @@ Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
 Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8
 Bloomberg TV Australia (270p),https://bloomberg.com/media-manifest/streams/aus.m3u8
 C31 Melbourne (240p),https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
-CGTN (1080p),https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-CGTN Documentary (1080p),https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-CGTN Global Biz (1080p),https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 Channel 200 (540p),https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 China Travel (1080p),https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 Cricket Gold (1080p),https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
