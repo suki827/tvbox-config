@@ -1,40 +1,4 @@
-新西兰,#genre#
-HGTV,https://i.mjh.nz/.r/sky-hgtv.m3u8
-CNN Headlines International,https://i.mjh.nz/.r/sky-ptcn.m3u8
-MovieSphere,https://i.mjh.nz/.r/sky-ptms.m3u8
-Below Deck Vault,https://i.mjh.nz/.r/sky-fast3.m3u8
-MythBusters,https://i.mjh.nz/.r/sky-ptmb.m3u8
-Warner Bros TV True Crime,https://i.mjh.nz/.r/sky-fast4.m3u8
-Warner Bros TV Paranormal,https://i.mjh.nz/.r/sky-fast5.m3u8
-Warner Bros TV Motorheads,https://i.mjh.nz/.r/sky-fast1.m3u8
-Warner Bros TV Deadliest Catch,https://i.mjh.nz/.r/sky-fast2.m3u8
-Warner Bros TV House Hunters,https://i.mjh.nz/.r/sky-fast6.m3u8
-JuiceTV,https://i.mjh.nz/.r/mood-1290.m3u8
-J2,https://i.mjh.nz/.r/mood-1289.m3u8
-Big Rig,https://i.mjh.nz/.r/mood-1286.m3u8
-Melo,https://i.mjh.nz/.r/mood-1288.m3u8
-The Groat,https://i.mjh.nz/.r/mood-1287.m3u8
-Three,https://i.mjh.nz/.r/three.m3u8
-Bravo,https://i.mjh.nz/.r/bravo.m3u8
-Whakaata Māori,https://i.mjh.nz/.r/maori-tv.m3u8
-Sky Open,https://i.mjh.nz/.r/prime.m3u8
-RUSH,https://i.mjh.nz/.r/rush-nz.m3u8
-Te Reo,https://i.mjh.nz/.r/te-reo.m3u8
-ThreePlus1,https://i.mjh.nz/.r/three-plus1.m3u8
-Bravo PLUS 1,https://i.mjh.nz/.r/bravo-plus1.m3u8
-eden,https://i.mjh.nz/.r/eden.m3u8
-Al Jazeera,https://i.mjh.nz/.r/al-jazeera.m3u8
-Trackside 1,https://i.mjh.nz/.r/trackside-1.m3u8
-Trackside 2,https://i.mjh.nz/.r/trackside-2.m3u8
-Firstlight,https://i.mjh.nz/.r/firstlight.m3u8
-Hope Channel,https://i.mjh.nz/.r/hope-channel.m3u8
-Parliament TV,https://i.mjh.nz/.r/parliament-tv.m3u8
-Wairarapa TV,https://i.mjh.nz/.r/wairarapa-tv.m3u8
-CH200,https://i.mjh.nz/.r/ch200.m3u8
-Redbull TV,https://i.mjh.nz/.r/redbull-tv.m3u8
-Channel News Asia (CNA),https://i.mjh.nz/.r/channel-news-asia.m3u8
-DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
-中国,#genre#
+中国·国内,#genre#
 CCTV1,http://173.208.212.130:8181/720p/cctv1.m3u8
 CCTV2,http://173.208.212.130:8181/720p/cctv2.m3u8
 CCTV3,http://173.208.212.130:8181/720p/cctv3.m3u8
@@ -99,7 +63,7 @@ CCTV央视台球,http://173.208.212.130:8181/720p/ystq.m3u8
 邵氏1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbsswx
 邵氏2,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssdz
 邵氏3,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssxj
-央视国际,#genre#
+中国·国际,#genre#
 CCTV4 亚洲,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV4 欧洲,https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=1192000&audioId=1&videoId=12
 CCTV4 美洲,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
@@ -109,6 +73,49 @@ CGTN Global Biz 环球财经,https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d43
 CGTN 法语,https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 CGTN 西班牙语,https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 CGTN 俄语,https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+新西兰·新闻,#genre#
+CNN Headlines International,https://i.mjh.nz/.r/sky-ptcn.m3u8
+Al Jazeera,https://i.mjh.nz/.r/al-jazeera.m3u8
+Channel News Asia (CNA),https://i.mjh.nz/.r/channel-news-asia.m3u8
+DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+新西兰·纪录片,#genre#
+MythBusters,https://i.mjh.nz/.r/sky-ptmb.m3u8
+Warner Bros TV True Crime,https://i.mjh.nz/.r/sky-fast4.m3u8
+Warner Bros TV Paranormal,https://i.mjh.nz/.r/sky-fast5.m3u8
+Warner Bros TV Motorheads,https://i.mjh.nz/.r/sky-fast1.m3u8
+Warner Bros TV Deadliest Catch,https://i.mjh.nz/.r/sky-fast2.m3u8
+新西兰·体育,#genre#
+Trackside 1,https://i.mjh.nz/.r/trackside-1.m3u8
+Trackside 2,https://i.mjh.nz/.r/trackside-2.m3u8
+Redbull TV,https://i.mjh.nz/.r/redbull-tv.m3u8
+新西兰·影视娱乐,#genre#
+HGTV,https://i.mjh.nz/.r/sky-hgtv.m3u8
+MovieSphere,https://i.mjh.nz/.r/sky-ptms.m3u8
+Below Deck Vault,https://i.mjh.nz/.r/sky-fast3.m3u8
+Warner Bros TV House Hunters,https://i.mjh.nz/.r/sky-fast6.m3u8
+Bravo,https://i.mjh.nz/.r/bravo.m3u8
+RUSH,https://i.mjh.nz/.r/rush-nz.m3u8
+Bravo PLUS 1,https://i.mjh.nz/.r/bravo-plus1.m3u8
+eden,https://i.mjh.nz/.r/eden.m3u8
+新西兰·音乐,#genre#
+JuiceTV,https://i.mjh.nz/.r/mood-1290.m3u8
+J2,https://i.mjh.nz/.r/mood-1289.m3u8
+Big Rig,https://i.mjh.nz/.r/mood-1286.m3u8
+Melo,https://i.mjh.nz/.r/mood-1288.m3u8
+The Groat,https://i.mjh.nz/.r/mood-1287.m3u8
+新西兰·公共事务,#genre#
+Parliament TV,https://i.mjh.nz/.r/parliament-tv.m3u8
+新西兰·宗教,#genre#
+Firstlight,https://i.mjh.nz/.r/firstlight.m3u8
+Hope Channel,https://i.mjh.nz/.r/hope-channel.m3u8
+新西兰·综合与地方台,#genre#
+Three,https://i.mjh.nz/.r/three.m3u8
+Whakaata Māori,https://i.mjh.nz/.r/maori-tv.m3u8
+Sky Open,https://i.mjh.nz/.r/prime.m3u8
+Te Reo,https://i.mjh.nz/.r/te-reo.m3u8
+ThreePlus1,https://i.mjh.nz/.r/three-plus1.m3u8
+Wairarapa TV,https://i.mjh.nz/.r/wairarapa-tv.m3u8
+CH200,https://i.mjh.nz/.r/ch200.m3u8
 美国·新闻,#genre#
 Amu TV,https://jmc-live.ercdn.net/amutv/amutv.m3u8
 Black News Channel (1080p),https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
@@ -150,30 +157,6 @@ The Young Turks (720p),https://tyt-samsungus.amagi.tv/playlist.m3u8
 VoA TV (1080p),https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
 VoA TV Persian (1080p),https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
 W14DK-D 14.2,https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
-大洋洲·新闻,#genre#
-ABC News (720p),https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-Al Jazeera English (1080p),https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-Arirang UN (1080p),https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-Euronews English (720p),https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
-Euronews English HD,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-Euronews French (720p),https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
-France 24 (1080p),https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
-France 24 English (1080p),https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
-i24NEWS English World (1080p),https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
-News24 (1080p),https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
-News24 World,https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
-News of the World (720p),https://nowhls.wns.live/hls/stream.m3u8
-NHK World-Japan (1080p),https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-NowMedia Television (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
-NowMedia Television Spanish (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
-Sky News Extra 1 (540p),https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-Sky News Extra 2 (540p) [Not 24/7],https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-Sky News Extra 3 (1080p),https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-TOI Global (1080p),https://live.sli.ke/live/npnhm84gz9/master.m3u8
-TRT World (720p),https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
-TRT World HD,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
-UN Web TV (540p),https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
-WION (1080p),http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
 美国·纪录片,#genre#
 Atlas (480p),https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 Autentic History (1080p),https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
@@ -197,13 +180,6 @@ Story Television KPVM-LD,https://2-fss-1.streamhoster.com/pl_122/206858-4412976-
 Story Television WCIU-TV,https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
 True History (720p),https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 Unidentified (1080p),https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
-大洋洲·纪录片,#genre#
-Adventure Earth (1080p),https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
-China Travel (1080p),https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-Discovering China (1080p),https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
-DocuBox,https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-RT Documentary (1080p) [Geo-blocked],https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-WildEarth (1080p),https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 美国·少儿,#genre#
 3ABN Kids,https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 90's Kids,https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
@@ -242,9 +218,6 @@ Super Simple Songs (1080p),https://janson-supersimplesongs-1-us.roku.wurl.tv/pla
 TG Junior (720p),https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 Totally Turtles (United States),https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 TVS Hi Tops (720p),https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
-大洋洲·少儿,#genre#
-ABC Kids,https://c.mjh.nz/abc-kids.m3u8
-ZooMoo (1080p),https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 美国·财经,#genre#
 30A Investment Pitch (720p),https://30a-tv.com/feeds/xodglobal/30atv.m3u8
 Ameritrade (1080p) [Not 24/7],https://tdameritrade-vizio.amagi.tv/playlist.m3u8
@@ -255,18 +228,10 @@ Business Rockstars (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?
 Comercio TV (1080p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16960
 EntrepreneurTV (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506
 Yahoo! Finance (1080p),https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
-大洋洲·财经,#genre#
-Bloomberg TV + (2160p),https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
-Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
-Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8
-Bloomberg TV Australia (270p),https://bloomberg.com/media-manifest/streams/aus.m3u8
 美国·天气,#genre#
 The Weather Channel (1080p),https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
 WeatherNation (1080p),https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
 WeatherSpy (United States) (720p),https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8
-大洋洲·天气,#genre#
-Sky News Weather Channel,https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
-WeatherSpy (Australia) (720p),https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
 美国·体育,#genre#
 30A Golf Kingdom (720p),https://30a-tv.com/feeds/vidaa/golf.m3u8
 ACC Digital Network (1080p),https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
@@ -313,13 +278,6 @@ Women's Sports Network (1080p),https://d39accvx65hq9o.cloudfront.net/Womens_Spor
 World Poker Tour (1080p),https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8
 XFC TV (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
 Yes Network (720p),http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-大洋洲·体育,#genre#
-Cricket Gold (1080p),https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-FIFA+ (720p),https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
-Fox Sports News (1080p),https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-Racer Select (1080p),https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
-Red Bull TV AU (1080p),https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
-Sky Racing 1 (720p),https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 美国·动画,#genre#
 Anime x HIDIVE,https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8
 Crunchyroll (720p),https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
@@ -483,10 +441,6 @@ Weeds & Nurse Jackie (720p),https://jmp2.uk/plu-688a44cf5d73ec0a3f49718b.m3u8
 Western TV,https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
 Whiplash Cinema (480p),https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 Wild 'N Out,https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
-大洋洲·影视,#genre#
-10 Bold (1080p),https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
-FILMBOX+ Festival,https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
-FILMBOX+ Festival HD (1080p),https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 美国·音乐,#genre#
 30A Music (720p),https://30a-tv.com/music.m3u8
 ACE Country Radio KPVM-LD,https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
@@ -514,10 +468,6 @@ Video Mix TV,https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m
 WVCU-LP (1080p),https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 XITE Classic Country (720p),https://jmp2.uk/plu-623b92a2ccefed0007b1db48.m3u8
 Yo! MTV (1080p),https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
-大洋洲·音乐,#genre#
-Euro Indie Music Chart TV (360p),http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
-Kordia TV (1080p),https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
-Star 101 FM [Not 24/7],https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
 美国·娱乐生活,#genre#
 30A Georgia Hollywood Review (720p),https://30a-tv.com/gh.m3u8
 30A Luxe Life Discovered (720p),https://30a-tv.com/feeds/vidaa/luxelife.m3u8
@@ -640,14 +590,6 @@ VH1 Queens of Reality,https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 WWON-TV Channel 48,https://tv2.fastcast4u.com:3943/stream/play.m3u8
 Young Hollywood (720p),https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
 YTA TV (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767
-大洋洲·娱乐生活,#genre#
-ABC Entertains (720p),https://c.mjh.nz/abc-me.m3u8
-ABC TV Plus (720p),https://c.mjh.nz/abc-tv-plus.m3u8
-Channel 200 (540p),https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
-NHK World Premium (720p),https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
-Superyacht TV (1080p),https://sy.wns.live/hls/stream.m3u8
-The Pet Collective Australia (720p),https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
-TV5MONDE Chefs (1080p),https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 美国·文化教育,#genre#
 BATV Educational Channel,https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 BUTV10 (1080p) [Not 24/7],https://cdnapisec.kaltura.com/p/2184561/sp/218456100/playManifest/entryId/1_68qxw4eu/format/applehttp/a.m3u8
@@ -707,9 +649,6 @@ PursuitUP (1080p),https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
 Screen Dreams (720p),https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
 TVS Travel Network (720p) [Not 24/7],https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
 Waypoint TV (1080p),https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
-大洋洲·旅行户外,#genre#
-DroneTV (1080p),https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
-Horse & Country TV (1080p),https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 美国·综合与地方台,#genre#
 ABC KAAL (1080p),https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 ABC KSTP-TV (1080p),https://amg01942-amg01942c2-stirr-us-10173.playouts.now.amagi.tv/playlist.m3u8
@@ -847,21 +786,6 @@ WHOH-TV (360p),https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4
 Window TV (720p),https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
 WVVH-CD 18.1 (720p),https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
 Zarin TV (1080p),https://fl1002.bozztv.com/gf-zarintv/index.m3u8
-大洋洲·综合与地方台,#genre#
-ABC TV (720p),https://c.mjh.nz/abc-nsw.m3u8
-ABC TV ACT (720p),https://c.mjh.nz/abc-act.m3u8
-ABC TV NT (720p),https://c.mjh.nz/abc-nt.m3u8
-ABC TV QLD (720p),https://c.mjh.nz/abc-qld.m3u8
-ABC TV SA (720p),https://c.mjh.nz/abc-sa.m3u8
-ABC TV TAS (720p),https://c.mjh.nz/abc-tas.m3u8
-ABC TV VIC (720p),https://c.mjh.nz/abc-vic.m3u8
-ABC TV WA (720p),https://c.mjh.nz/abc-wa.m3u8
-Armenia 1 Sattelite (1080p),https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
-C31 Melbourne (240p),https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
-ERT Cosmos (1080p),https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
-KBS World (720p),https://stream8.cinerama.uz/1448/playlist.m3u8
-Mediaset Italia Australia (1080p),https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
-Rai Italia Australia (1080p),https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 美国·公共事务,#genre#
 AccessVision Channel 17 (720p),https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 ACTV (United States),https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
@@ -918,8 +842,6 @@ TV4 (United States) (360p),https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcit
 TVSA Government Channel (720p),https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
 Yuma Channel 72 (1080p),https://livestream.telvue.com/yumaaz1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 Yuma Channel 73 (1080p),https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-大洋洲·公共事务,#genre#
-Parliament TV (New Zealand) (1080p),https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
 美国·宗教,#genre#
 3ABN English,https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
 3ABN French,https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8
@@ -1016,12 +938,6 @@ Vida Mejor TV (480p),https://tgn.bozztv.com/betterlife/bettervida/bettervida/ind
 W14DK-D 14.1,https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8
 WLMB (1080p),https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8
 World Harvest TV (360p),https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
-大洋洲·宗教,#genre#
-3ABN International (720p),https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
-EWTN (United States) Asia-Pacific (720p),https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
-Firstlight (576p),https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
-Mission Asia (1080p),https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
-SBN TV International (720p),https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 美国·购物,#genre#
 30A The Beach Show (720p),https://30a-tv.com/beachy.m3u8
 Gem Shopping Network (720p),https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8
@@ -1035,6 +951,97 @@ QVC3 (1080p),https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master
 QVC (United States) (720p),https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
 RVTV (1080p),https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
 TVS Consumer Direct (720p),https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
+大洋洲·新闻,#genre#
+ABC News (720p),https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+Al Jazeera English (1080p),https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+Arirang UN (1080p),https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+Euronews English (720p),https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
+Euronews English HD,https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+Euronews French (720p),https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+France 24 (1080p),https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
+France 24 English (1080p),https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+i24NEWS English World (1080p),https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+News24 (1080p),https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
+News24 World,https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
+News of the World (720p),https://nowhls.wns.live/hls/stream.m3u8
+NHK World-Japan (1080p),https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+NowMedia Television (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
+NowMedia Television Spanish (1080p),https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
+Sky News Extra 1 (540p),https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+Sky News Extra 2 (540p) [Not 24/7],https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+Sky News Extra 3 (1080p),https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
+TOI Global (1080p),https://live.sli.ke/live/npnhm84gz9/master.m3u8
+TRT World (720p),https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+TRT World HD,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
+UN Web TV (540p),https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+WION (1080p),http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+大洋洲·纪录片,#genre#
+Adventure Earth (1080p),https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+China Travel (1080p),https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+Discovering China (1080p),https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
+DocuBox,https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+RT Documentary (1080p) [Geo-blocked],https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+WildEarth (1080p),https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+大洋洲·少儿,#genre#
+ABC Kids,https://c.mjh.nz/abc-kids.m3u8
+ZooMoo (1080p),https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+大洋洲·财经,#genre#
+Bloomberg TV + (2160p),https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
+Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
+Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8
+Bloomberg TV Australia (270p),https://bloomberg.com/media-manifest/streams/aus.m3u8
+大洋洲·天气,#genre#
+Sky News Weather Channel,https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
+WeatherSpy (Australia) (720p),https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
+大洋洲·体育,#genre#
+Cricket Gold (1080p),https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+FIFA+ (720p),https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
+Fox Sports News (1080p),https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+Racer Select (1080p),https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+Red Bull TV AU (1080p),https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
+Sky Racing 1 (720p),https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+大洋洲·影视,#genre#
+10 Bold (1080p),https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
+FILMBOX+ Festival,https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
+FILMBOX+ Festival HD (1080p),https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+大洋洲·音乐,#genre#
+Euro Indie Music Chart TV (360p),http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
+Kordia TV (1080p),https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+Star 101 FM [Not 24/7],https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
+大洋洲·娱乐生活,#genre#
+ABC Entertains (720p),https://c.mjh.nz/abc-me.m3u8
+ABC TV Plus (720p),https://c.mjh.nz/abc-tv-plus.m3u8
+Channel 200 (540p),https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+NHK World Premium (720p),https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+Superyacht TV (1080p),https://sy.wns.live/hls/stream.m3u8
+The Pet Collective Australia (720p),https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
+TV5MONDE Chefs (1080p),https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+大洋洲·旅行户外,#genre#
+DroneTV (1080p),https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
+Horse & Country TV (1080p),https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
+大洋洲·综合与地方台,#genre#
+ABC TV (720p),https://c.mjh.nz/abc-nsw.m3u8
+ABC TV ACT (720p),https://c.mjh.nz/abc-act.m3u8
+ABC TV NT (720p),https://c.mjh.nz/abc-nt.m3u8
+ABC TV QLD (720p),https://c.mjh.nz/abc-qld.m3u8
+ABC TV SA (720p),https://c.mjh.nz/abc-sa.m3u8
+ABC TV TAS (720p),https://c.mjh.nz/abc-tas.m3u8
+ABC TV VIC (720p),https://c.mjh.nz/abc-vic.m3u8
+ABC TV WA (720p),https://c.mjh.nz/abc-wa.m3u8
+Armenia 1 Sattelite (1080p),https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
+C31 Melbourne (240p),https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
+ERT Cosmos (1080p),https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+KBS World (720p),https://stream8.cinerama.uz/1448/playlist.m3u8
+Mediaset Italia Australia (1080p),https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
+Rai Italia Australia (1080p),https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
+大洋洲·公共事务,#genre#
+Parliament TV (New Zealand) (1080p),https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
+大洋洲·宗教,#genre#
+3ABN International (720p),https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
+EWTN (United States) Asia-Pacific (720p),https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
+Firstlight (576p),https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
+Mission Asia (1080p),https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
+SBN TV International (720p),https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 英语·动画,#genre#
 Avatar (Germany),https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 Pluto TV Animation,https://jmp2.uk/plu-612f761008a9e50007984ba0.m3u8
