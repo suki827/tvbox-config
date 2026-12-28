@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 138,
-  "version_name": "0.1.17",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-138/yingku-138.apk",
-  "sha256": "60f3bca542c62a809c662ebc6e7020145de5c190d19bbebcbadd5f89f91dd329",
-  "size_bytes": 11102852,
-  "notes": "修复首集超时导致整季被隐藏、返回上一集沿用失败缓存的问题。搜索会补测其他正片，点击播放重新检查同集其他线路。仅读到视频分片的结果标为待实播。"
+  "version_code": 139,
+  "version_name": "0.1.18",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-139/yingku-tv-0.1.18-139.apk",
+  "sha256": "eb8831315efd44f1e3d6c8ed56d4b8844c85a6963323c480879d068f94247874",
+  "size_bytes": 11135620,
+  "notes": "进度条下移并缩小，暂停或松开快进键后 3 秒自动隐藏。优化点播广告过滤，支持跨集比对、本地特征学习、同画质优先少广告线路、本集关闭过滤和异常回退。"
 }
