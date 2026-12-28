@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 140,
-  "version_name": "0.1.19",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-140/yingku-tv-0.1.19-140.apk",
-  "sha256": "c5734abe77a142346c1edcb90ad36942ef6dc1c1f79ee11bdd44fb2f3ffd2869",
+  "version_code": 141,
+  "version_name": "0.1.20",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-141/yingku-tv-0.1.20-141.apk",
+  "sha256": "73add16921ba9dd3f57a264b06b5b8b5c57aad66f42eeeae8a35a6caefed6685",
   "size_bytes": 11135620,
-  "notes": "修复部分点播片源在邻集不可用时漏掉片尾广告的问题。智能模式可在首次加载时识别与本集中插完全相同的片尾插播。默认更新通道仅使用 GitHub。"
+  "notes": "点播画面出现后在右上角显示广告过滤结果，控制栏区分待跳过和实际已过滤的段数。改进多画质、片尾插播识别和邻集不可用时的连续播放比对。"
 }
