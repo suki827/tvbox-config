@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 137,
-  "version_name": "0.1.16",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-137/yingku-137.apk",
-  "sha256": "be14c4998e67e461bf3a83cd7f7cd4d33b299bd6c9c6c16e0a81971a6b08ade3",
+  "version_code": 138,
+  "version_name": "0.1.17",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-138/yingku-138.apk",
+  "sha256": "60f3bca542c62a809c662ebc6e7020145de5c190d19bbebcbadd5f89f91dd329",
   "size_bytes": 11102852,
-  "notes": "点播按集混合选源，优先流畅 1080P。进入详情后继续搜索并合并选集，保留当前选择。复用已试播线路，未验证的集数限时优选，连播时提前检查下一集。"
+  "notes": "修复首集超时导致整季被隐藏、返回上一集沿用失败缓存的问题。搜索会补测其他正片，点击播放重新检查同集其他线路。仅读到视频分片的结果标为待实播。"
 }
