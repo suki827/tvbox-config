@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 135,
-  "version_name": "0.1.14",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-135/yingku-135.apk",
-  "sha256": "df87a35448f9cea573b7de17c779fbb5d18aa453df5e5985905e51b11b571113",
+  "version_code": 136,
+  "version_name": "0.1.15",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-136/yingku-136.apk",
+  "sha256": "335434da0ae805d66a9729a18e4a90e77ce325ac9f87d810ba29517278b37e19",
   "size_bytes": 11086468,
-  "notes": "点播默认优先流畅的 1080P，保留手动选择 4K。搜索显示已搜、命中、校验和通过预检的源数。改进同季跨分类聚合、失效过滤与按集换源，支持显示失效结果和重新校验。"
+  "notes": "点播搜索先静音试播，确认连续画面和音频解码后再推荐，优先流畅的 1080P。同一节目同一季合并显示，优化多线路选择、按集换源和搜索校验进度。"
 }
