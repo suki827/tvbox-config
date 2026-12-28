@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 141,
-  "version_name": "0.1.20",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-141/yingku-tv-0.1.20-141.apk",
-  "sha256": "73add16921ba9dd3f57a264b06b5b8b5c57aad66f42eeeae8a35a6caefed6685",
-  "size_bytes": 11135620,
-  "notes": "点播画面出现后在右上角显示广告过滤结果，控制栏区分待跳过和实际已过滤的段数。改进多画质、片尾插播识别和邻集不可用时的连续播放比对。"
+  "version_code": 142,
+  "version_name": "0.1.21",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-142/yingku-tv-0.1.21-142.apk",
+  "sha256": "c82d6c73b33b4d4ba008d901be0bf893a1abee3cff2a90ac46e255c071ea60ef",
+  "size_bytes": 11533548,
+  "notes": "启用「珠母流光」新图标和配套影库 TV 桌面横幅，适配圆形、方形桌面及旧版电视盒子。"
 }
