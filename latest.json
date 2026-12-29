@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 142,
-  "version_name": "0.1.21",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-142/yingku-tv-0.1.21-142.apk",
-  "sha256": "c82d6c73b33b4d4ba008d901be0bf893a1abee3cff2a90ac46e255c071ea60ef",
-  "size_bytes": 11533548,
-  "notes": "启用「珠母流光」新图标和配套影库 TV 桌面横幅，适配圆形、方形桌面及旧版电视盒子。"
+  "version_code": 143,
+  "version_name": "0.1.22",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-143/yingku-tv-0.1.22-143.apk",
+  "sha256": "d2c82503052fa5ae7981a1fe1bf7628d394bcfb269e5fb4516f69773439bb396",
+  "size_bytes": 11549932,
+  "notes": "接入 TVBox 订阅中按域名匹配的 HLS 广告分段规则，修复同目录、随机文件名导致的插播漏检。支持读取现有订阅缓存，优化跨集比对和重复片头广告过滤。"
 }
