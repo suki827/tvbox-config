@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 143,
-  "version_name": "0.1.22",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-143/yingku-tv-0.1.22-143.apk",
-  "sha256": "d2c82503052fa5ae7981a1fe1bf7628d394bcfb269e5fb4516f69773439bb396",
+  "version_code": 144,
+  "version_name": "0.1.23",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-144/yingku-tv-0.1.23-144.apk",
+  "sha256": "ff51a31f9e5ad2b3cf527303170d1ee91a11a2d0b1cd6954d7f72c3951c0c6c2",
   "size_bytes": 11549932,
-  "notes": "接入 TVBox 订阅中按域名匹配的 HLS 广告分段规则，修复同目录、随机文件名导致的插播漏检。支持读取现有订阅缓存，优化跨集比对和重复片头广告过滤。"
+  "notes": "优化点播广告过滤，结合订阅时长规则、分片编号和域名识别插播，增强片头片尾识别和正常章节保护。播放时显示实际移除的广告分片数与时长。"
 }
