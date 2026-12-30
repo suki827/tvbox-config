@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 145,
-  "version_name": "0.1.24",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-145/yingku-tv-0.1.24-145.apk",
-  "sha256": "6b0392efe3a54bc359cac531bf688b6e4cd7d3c90953a6ea304cd17014d916cc",
+  "version_code": 146,
+  "version_name": "0.1.25",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-146/yingku-tv-0.1.25-146.apk",
+  "sha256": "421901c3dd76d6cd9fdb1b4d539eadaa9ae37b4e9b6b65525081740675524aa7",
   "size_bytes": 11566316,
-  "notes": "重设计电视搜索页，新增六列遥控器键盘、首字母与季号搜索、热门推荐及腾讯视频和爱奇艺在线联想。支持按原文搜索，设置中的播放与外观可关闭在线联想。"
+  "notes": "点播缓冲超时、网络异常、重试和换源不再自动关闭广告过滤。精简点播操作栏，选集排第三、换源排第四。广告过滤由播放设置统一控制。"
 }
