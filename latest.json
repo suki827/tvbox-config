@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 146,
-  "version_name": "0.1.25",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-146/yingku-tv-0.1.25-146.apk",
-  "sha256": "421901c3dd76d6cd9fdb1b4d539eadaa9ae37b4e9b6b65525081740675524aa7",
+  "version_code": 147,
+  "version_name": "0.1.0",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-147/yingku-tv-0.1.0-147.apk",
+  "sha256": "70b7956a567aac0502c797032e571245006a933291360567a48326ea54e48e41",
   "size_bytes": 11566316,
-  "notes": "点播缓冲超时、网络异常、重试和换源不再自动关闭广告过滤。精简点播操作栏，选集排第三、换源排第四。广告过滤由播放设置统一控制。"
+  "notes": "缩小播放栏功能按钮、字号和间距，保留原有排列和遥控器焦点。显示版本从 0.1.0 重新开始，内部构建号 147，支持从 146 版覆盖更新。"
 }
