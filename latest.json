@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 147,
-  "version_name": "0.1.0",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-147/yingku-tv-0.1.0-147.apk",
-  "sha256": "70b7956a567aac0502c797032e571245006a933291360567a48326ea54e48e41",
+  "version_code": 148,
+  "version_name": "0.1.1",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-148/yingku-tv-0.1.1-148.apk",
+  "sha256": "7d33fd1a19154b1ff498a5b25f06bc60dfe1ca60880f6b449aab010c2f2d24a6",
   "size_bytes": 11566316,
-  "notes": "缩小播放栏功能按钮、字号和间距，保留原有排列和遥控器焦点。显示版本从 0.1.0 重新开始，内部构建号 147，支持从 146 版覆盖更新。"
+  "notes": "修复加更节目中同一广告在片头、片中和片尾各出现一次时漏掉片头的问题。核对分片地址、顺序和时长，保留相邻的短正片。"
 }
