@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 148,
-  "version_name": "0.1.1",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-148/yingku-tv-0.1.1-148.apk",
-  "sha256": "7d33fd1a19154b1ff498a5b25f06bc60dfe1ca60880f6b449aab010c2f2d24a6",
+  "version_code": 149,
+  "version_name": "0.1.2",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-149/yingku-tv-0.1.2-149.apk",
+  "sha256": "aa2e613c188ba51115f75ad6600566b880774ff39e2bde140a6f8e181f33c88f",
   "size_bytes": 11566316,
-  "notes": "修复加更节目中同一广告在片头、片中和片尾各出现一次时漏掉片头的问题。核对分片地址、顺序和时长，保留相邻的短正片。"
+  "notes": "综艺详情与播放器支持正片、加更、纯享、花絮/其他和全部。默认正片，上下集与自动连播跟随当前分类。优化多源同一期上下集的去重与续播定位。"
 }
