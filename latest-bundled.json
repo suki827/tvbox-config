@@ -1,0 +1,9 @@
+{
+  "package_name": "com.suki827.tv.independent",
+  "version_code": 156,
+  "version_name": "0.1.7-bundled",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-156/yingku-tv-0.1.7-bundled-156.apk",
+  "sha256": "4655a55b9338910000571ff3dbadab73d0324e406b04de67037749b0d46a357f",
+  "size_bytes": 9162408,
+  "notes": "国内内置版，保留 58 个国内直播频道和点播配置，使用独立更新清单。修复搜索联想带上“电视剧”等类型后缀导致搜不到节目的问题，保留季号和年份筛选。"
+}
