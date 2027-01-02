@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 150,
-  "version_name": "0.1.3",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-150/yingku-tv-0.1.3-150.apk",
-  "sha256": "fea19e3fddfab63db4da3c99d01ec0806e096d777d691c4924fdb71fd452a02c",
-  "size_bytes": 8777052,
-  "notes": "最低支持 Android 5.0，兼容旧电视的存储权限和扫码连接。Android 5 上 LibreTV 密码和登录状态仅在应用运行期间保留。"
+  "version_code": 154,
+  "version_name": "0.1.6",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-154/yingku-tv-0.1.6-154.apk",
+  "sha256": "2bd1aa9f262389596db5c44b78bfd522f7b8580d66d35e0694516fd60941e6c4",
+  "size_bytes": 9133538,
+  "notes": "遥控器搜索新增离线拼音选字、候选翻页和连续输入，支持全拼、首字母及季号匹配。优化直播选线和首帧超时切换。本次为通用订阅版，国内内置版用户如需保留内置频道请勿覆盖。"
 }
