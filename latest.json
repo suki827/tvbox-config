@@ -1,9 +1,9 @@
 {
   "package_name": "com.suki827.tv.independent",
-  "version_code": 154,
-  "version_name": "0.1.6",
-  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-154/yingku-tv-0.1.6-154.apk",
-  "sha256": "2bd1aa9f262389596db5c44b78bfd522f7b8580d66d35e0694516fd60941e6c4",
+  "version_code": 155,
+  "version_name": "0.1.7",
+  "apk_url": "https://github.com/suki827/tvbox-config/releases/download/yingku-155/yingku-tv-0.1.7-155.apk",
+  "sha256": "441b832c10e3683957c77c53fcad0814af6171ee6b9ee17ca51cacfe73e88b5f",
   "size_bytes": 9133538,
-  "notes": "遥控器搜索新增离线拼音选字、候选翻页和连续输入，支持全拼、首字母及季号匹配。优化直播选线和首帧超时切换。本次为通用订阅版，国内内置版用户如需保留内置频道请勿覆盖。"
+  "notes": "通用兼容版，使用在线订阅。原国内内置版请下载 156 内置包。修复搜索联想带上“电视剧”等类型后缀导致搜不到节目的问题，保留季号和年份筛选。"
 }
